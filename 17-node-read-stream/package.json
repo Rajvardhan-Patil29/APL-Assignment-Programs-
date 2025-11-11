@@ -1,0 +1,12 @@
+{
+  "name": "17-node-read-stream",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to read from a stream",
+  "main": "read-stream.js",
+  "scripts": {
+    "start": "node read-stream.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "6-node-callback-function",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to demonstrate callback functions",
+  "main": "callback.js",
+  "scripts": {
+    "start": "node callback.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

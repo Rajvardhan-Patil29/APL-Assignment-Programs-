@@ -1,0 +1,12 @@
+{
+  "name": "14-node-path-module",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to demonstrate path module functions",
+  "main": "path-module.js",
+  "scripts": {
+    "start": "node path-module.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

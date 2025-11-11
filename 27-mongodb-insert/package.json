@@ -1,0 +1,15 @@
+{
+  "name": "27-mongodb-insert",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to insert a record into MongoDB",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^6.2.0"
+  }
+}

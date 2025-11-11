@@ -1,0 +1,12 @@
+{
+  "name": "11-node-console-functions",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to demonstrate console functions",
+  "main": "console-functions.js",
+  "scripts": {
+    "start": "node console-functions.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

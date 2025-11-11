@@ -1,0 +1,12 @@
+{
+  "name": "18-node-write-stream",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to write to a stream",
+  "main": "write-stream.js",
+  "scripts": {
+    "start": "node write-stream.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

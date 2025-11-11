@@ -1,0 +1,12 @@
+{
+  "name": "16-node-dns-module",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to demonstrate dns module functions",
+  "main": "dns-module.js",
+  "scripts": {
+    "start": "node dns-module.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

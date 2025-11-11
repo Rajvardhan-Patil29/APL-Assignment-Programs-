@@ -1,0 +1,12 @@
+{
+  "name": "8-node-write-file",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to write to a file",
+  "main": "write-file.js",
+  "scripts": {
+    "start": "node write-file.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

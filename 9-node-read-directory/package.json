@@ -1,0 +1,12 @@
+{
+  "name": "9-node-read-directory",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to read a directory",
+  "main": "read-dir.js",
+  "scripts": {
+    "start": "node read-dir.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

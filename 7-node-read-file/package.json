@@ -1,0 +1,12 @@
+{
+  "name": "7-node-read-file",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to read a file",
+  "main": "read-file.js",
+  "scripts": {
+    "start": "node read-file.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

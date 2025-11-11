@@ -1,0 +1,13 @@
+{
+  "name": "15-node-net-module",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to demonstrate net module functions",
+  "main": "net-server.js",
+  "scripts": {
+    "start:server": "node net-server.js",
+    "start:client": "node net-client.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

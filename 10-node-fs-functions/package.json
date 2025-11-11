@@ -1,0 +1,12 @@
+{
+  "name": "10-node-fs-functions",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to demonstrate fs module functions",
+  "main": "fs-functions.js",
+  "scripts": {
+    "start": "node fs-functions.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

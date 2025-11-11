@@ -1,0 +1,15 @@
+{
+  "name": "23-express-post-method",
+  "version": "1.0.0",
+  "description": "A simple Express.js program to demonstrate the POST method",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

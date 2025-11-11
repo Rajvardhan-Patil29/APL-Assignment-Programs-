@@ -1,0 +1,12 @@
+{
+  "name": "13-node-os-module",
+  "version": "1.0.0",
+  "description": "A simple Node.js program to demonstrate os module functions",
+  "main": "os-module.js",
+  "scripts": {
+    "start": "node os-module.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

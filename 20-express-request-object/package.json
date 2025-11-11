@@ -1,0 +1,15 @@
+{
+  "name": "20-express-request-object",
+  "version": "1.0.0",
+  "description": "A simple Express.js program to demonstrate the request object",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
